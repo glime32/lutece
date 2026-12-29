@@ -33,6 +33,8 @@ il y a 664579 nombres premiers jusqu'à 10 millions
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/lutece/releases/latest), prêt à servir.
+
 ```sh
 python3 lutece.py exemples/reines.lut           # compile et lance
 python3 lutece.py exemples/reines.lut -o reines # produit l'exécutable
